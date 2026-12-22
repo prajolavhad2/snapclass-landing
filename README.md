@@ -7,6 +7,7 @@ and students.
 
 This repository contains the SnapClass landing page, built with Flask and
 Jinja. The interactive attendance application is hosted separately:
+**Live application:landing** https://snapclass-landing-umber.vercel.app/#
 
 - **Live application:** https://snapclassatten.streamlit.app/
 
